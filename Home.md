@@ -1,6 +1,3 @@
-Welcome to the knowladgeBase wiki!
+# Platform For Testing
 
-# Technology stack
-
-- Node.js
-- Angular
+...
